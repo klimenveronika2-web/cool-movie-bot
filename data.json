@@ -1,0 +1,134 @@
+[
+    {
+        "name": "Harry Potter and the Philosopher's Stone",
+        "year": 2001,
+        "description": "Harry Potter and the Philosopher's Stone (also known as Harry Potter and the Sorcerer's Stone in the United States) is a 2001 fantasy film directed by Chris Columbus and produced by David Heyman, from a screenplay by Steve Kloves, based on the 1997 novel of the same name by J. K. Rowling. It is the first instalment in the Harry Potter film series. The film stars Daniel Radcliffe as Harry Potter, with Rupert Grint as Ron Weasley, and Emma Watson as Hermione Granger. Its story follows Harry's first year at Hogwarts School of Witchcraft and Wizardry as he discovers that he is a famous wizard and begins his formal wizarding education.",
+        "rating": 7.1,
+        "genre": "Fantasy",
+        "actors": [
+            "Daniel Radcliffe",
+            "Rupert Grint",
+            "Emma Watson",
+            "John Cleese",
+            "Robbie Coltrane",
+            "Warwick Davis",
+            "Richard Griffiths",
+            "Richard Harris",
+            "Ian Hart",
+            "John Hurt",
+            "Alan Rickman",
+            "Fiona Shaw",
+            "Maggie Smith",
+            "Julie Walters"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/7/7a/Harry_Potter_and_the_Philosopher%27s_Stone_banner.jpg"
+    },
+    {
+        "name": "Garfield: The Movie",
+        "year": 2004,
+        "description": "Garfield: The Movie is a 2004 American comedy film based on Jim Davis' comic strip Garfield. Directed by Peter Hewitt and written by Joel Cohen and Alec Sokolow, it stars Breckin Meyer as Jon Arbuckle, Jennifer Love Hewitt as Dr. Liz Wilson and features Bill Murray as the voice of Garfield, who was created with computer-generated imagery.",
+        "rating": 3.52,
+        "genre": "Fantasy",
+        "actors": [
+            "Breckin Meyer",
+            "Jennifer Love Hewitt",
+            "Stephen Tobolowsky",
+            "Bill Murray"
+        ],
+        "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/e/eb/Garfield_ver6.jpg/220px-Garfield_ver6.jpg"
+    },
+    {
+        "name": "Apothecary Diaries",
+        "year": 2023,
+        "description": "The Apothecary Diaries is a historical mystery, drama, and romance series written by Natsu Hyūga, set in a fictional country inspired by Imperial China. It follows Maomao, a sharp-witted, poison-obsessed apothecary's daughter who is kidnapped from a district and sold into servitude at the Imperial Palace, where she uses her medical knowledge and deduction skills to solve palace mysteries and medical crises.",
+        "rating": 9,
+        "genre": "Detective",
+        "actors": [
+            "Emi Lo",
+            "Kaiji Tang",
+            "Alex Hom",
+            "Molly Zhang",
+            "Trina Nishimura",
+            "Reshel Mae",
+            "Monica Rial",
+            "Suzie Yeung",
+            "Bree Han",
+            "Ricco Fajardo"
+        ],
+        "poster": "https://commons.wikimedia.org/wiki/File:Red_Apple.jpg"
+    },
+    {
+        "name": "Interstellar",
+        "rating": 8.7,
+        "actors": [
+            "Matthew McConaughey",
+            "Anne Hathaway",
+            "Jessica Chastain",
+            "Michael Caine",
+            "Matt Damon",
+            "Mackenzie Foy",
+            "Ellen Burstyn",
+            "John Lithgow",
+            "Timothée Chalamet",
+            "Casey Affleck",
+            "Wes Bentley",
+            "David Gyasi",
+            "Topher Grace",
+            "Bill Irwin",
+            "Josh Stewart",
+            "David Oyelowo",
+            "Leah Cairns",
+            "Collette Wolfe",
+            "William Devane",
+            "Francis X. McCarthy",
+            "Elyes Gabel"
+        ],
+        "genre": "Fiction",
+        "description": "Set in a dystopian near-future where global crop blights and dust storms threaten humanity with extinction, Interstellar follows former NASA pilot Joseph Cooper, who leaves his family behind to command a spacecraft through a newly discovered wormhole near Saturn in search of a habitable planet for the human race.",
+        "year": 2014,
+        "poster": "https://commons.wikimedia.org/wiki/File:Interstellar-logo.jpg"
+    },
+    {
+        "name": "Titanic",
+        "rating": 8.0,
+        "actors": [
+            "Leonardo DiCaprio",
+            "Kate Winslet",
+            "Billy Zane",
+            "Kathy Bates",
+            "Frances Fisher",
+            "Gloria Stuart",
+            "Bill Paxton",
+            "Bernard Hill",
+            "Victor Garber",
+            "Jonathan Hyde",
+            "David Warner",
+            "Danny Nucci."
+        ],
+        "genre": "Drama",
+        "description": "Titanic is an epic romantic drama directed by James Cameron set aboard the ill-fated maiden voyage of the RMS Titanic in 1912. The story follows Rose DeWitt Bukater (Kate Winslet), a disillusioned seventeen-year-old aristocrat trapped in a loveless engagement, and Jack Dawson (Leonardo DiCaprio), a free-spirited, penniless artist who wins a third-class ticket aboard the ship. As the two fall deeply in love despite the rigid social class divide, their romance turns into a desperate fight for survival when the \"unsinkable\" ocean liner strikes an iceberg and begins to sink in the freezing North Atlantic.",
+        "year": 1997,
+        "poster": "https://commons.wikimedia.org/wiki/File:Titanic_at_Cherbourg.jpg"
+    },
+    {
+        "name": "Jurassic Park",
+        "rating": 8.2,
+        "actors": [
+            "Sam Neill",
+            "Laura Dern",
+            "Jeff Goldblum",
+            "Richard Attenborough",
+            "Bob Peck",
+            "Martin Ferrero",
+            "BD Wong",
+            "Joseph Mazzello",
+            "Ariana Richards",
+            "Samuel L. Jackson",
+            "Wayne Knight."
+        ],
+        "genre": "Adventure",
+        "description": "Jurassic Park is a sci-fi adventure film directed by Steven Spielberg and based on Michael Crichton's novel. Wealthy industrialist John Hammond (Richard Attenborough) secretly creates a wildlife theme park on a remote island off Costa Rica populated with living dinosaurs cloned from prehistoric DNA. Before opening the park to the public, he invites a small group of experts—paleontologist Alan Grant (Sam Neill), paleobotanist Ellie Sattler (Laura Dern), and mathematician Ian Malcolm (Jeff Goldblum)—along with his two grandchildren to take a preview tour. When a disgruntled programmer sabotages the facility's security systems during a tropical storm, the power shuts down and the cloned predators break free, forcing the visitors into a desperate fight for survival.",
+        "year": 1993,
+        "poster": "https://commons.wikimedia.org/wiki/File:Jurassic_Park_-_panoramio_-_Jun_Maegawa.jpg"
+    }
+]
